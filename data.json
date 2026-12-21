@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-21 16:48",
-  "updatedAt": "2026-12-21T16:48:08+08:00",
+  "updated": "2026-12-21 16:54",
+  "updatedAt": "2026-12-21T16:54:00+08:00",
   "topics": [
     { "id": "t1", "title": "两个“王总”：一份被 Agent 搞串的高管评估报告", "column": "已确认", "cat": "部署实录", "pri": "P0", "diff": "低", "r": 5, "p": 4, "b": 4, "note": "" },
     { "id": "t2", "title": "Anthropic 和 OpenAI 都开始卖“人”：FDE 是真风口，还是集成税？", "column": "已确认", "cat": "AI 商业解剖", "pri": "P0", "diff": "低", "r": 5, "p": 4, "b": 5, "note": "" },
